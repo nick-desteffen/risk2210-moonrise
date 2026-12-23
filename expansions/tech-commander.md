@@ -3,6 +3,7 @@ layout: page
 title: "Tech Commander"
 permalink: /expansions/tech-commander
 ---
+<<<<<<< HEAD
 
 ![Card back](/assets/tech_commander/card_back.png)
 
@@ -69,3 +70,5 @@ Below is a listing of all the cards contained in the Tech Commander deck from se
   Cost: 4  
   Play this card after bidding for turn order has been completed.  
   Switch turn order markers with the opponent of your choice.
+=======
+>>>>>>> refs/remotes/origin/master

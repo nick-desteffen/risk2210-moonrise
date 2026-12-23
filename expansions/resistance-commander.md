@@ -3,6 +3,7 @@ layout: page
 title: "Resistance Commander"
 permalink: /expansions/resistance-commander
 ---
+<<<<<<< HEAD
 
 ![Card back](/assets/resistance_commander/card_back.png)
 
@@ -112,3 +113,5 @@ Here's a detailed breakdown of the Resistance Commander deck:
   Cost: 2  
   Before First Invasion  
   Choose a territory. All MODs except 1 must move to an adjacent territory controlled by the same player. If the player does not control an adjacent territory, destroy the MODs instead.
+=======
+>>>>>>> refs/remotes/origin/master

@@ -3,6 +3,7 @@ layout: page
 title: "Resources"
 permalink: /resources
 ---
+<<<<<<< HEAD
 
 ### Files
 
@@ -30,3 +31,5 @@ permalink: /resources
 [Kev's Lounge](http://kevslounge.blogspot.com/search/label/Risk%202210%20AD)  
 [Tyler2k's .info blog](https://sites.google.com/site/tyler2kdev/)  
 [SE Blog](https://sites.google.com/a/alumni.nd.edu/se-blog/risk)
+=======
+>>>>>>> refs/remotes/origin/master

@@ -3,6 +3,7 @@ layout: page
 title: "Titan"
 permalink: /expansions/titan
 ---
+<<<<<<< HEAD
 
 ## Rules
 
@@ -32,3 +33,5 @@ A pdf for printing your own cards
 [![Rhea](/assets/titan/Rhea.jpg)](/assets/titan/original/Rhea.png)
    
 [![Bonusboard](/assets/titan/BonusBoard.jpg)](/assets/titan/original/BonusBoard.png)
+=======
+>>>>>>> refs/remotes/origin/master

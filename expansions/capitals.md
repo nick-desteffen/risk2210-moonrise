@@ -3,6 +3,7 @@ layout: page
 title: "Capitals"
 permalink: /expansions/capitals
 ---
+<<<<<<< HEAD
 
 ![Card back](/assets/capitals/card_back-008b8efcc9f7de4529e5bae1478749762f64feee1506308ee972596067582cac.bmp)
 
@@ -132,3 +133,5 @@ You may optionally replace the colony influence cards with these cards:
   Cost: 0  
   After you successfuly invade a water territory with your Naval Commander.  
   Collect 2 energy. You may only play 1 copy of this card per turn.
+=======
+>>>>>>> refs/remotes/origin/master

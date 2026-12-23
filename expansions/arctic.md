@@ -3,6 +3,7 @@ layout: page
 title: "Arctic"
 permalink: /expansions/arctic
 ---
+<<<<<<< HEAD
 
 ## Rules
 
@@ -18,3 +19,5 @@ The bundled expansion pack contains high-resolution versions of the Arctic map a
 
 [![Arctic expansion pre warming](/assets/arctic/arctic_expansion_pre-warming.jpg)](/assets/arctic/original/arctic_expansion_pre-warming.jpg)
 [![Arctic expansion post warming](/assets/arctic/arctic_expansion_post-warming.jpg)](/assets/arctic/original/arctic_expansion_post-warming.jpg)
+=======
+>>>>>>> refs/remotes/origin/master

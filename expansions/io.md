@@ -3,6 +3,7 @@ layout: page
 title: "Io"
 permalink: /expansions/io
 ---
+<<<<<<< HEAD
 
 ## Rules
 
@@ -22,3 +23,5 @@ Map layout by [Teleute](http://boardgamegeek.com/user/teleute), design by [v0lra
 The bundled expansion pack contains high-resolution versions of the Io map and each territory card.
 
 [![Io](/assets/io/Io.jpg)](/assets/io/original/Io.jpg)
+=======
+>>>>>>> refs/remotes/origin/master

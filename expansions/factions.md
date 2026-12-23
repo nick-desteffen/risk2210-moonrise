@@ -3,6 +3,7 @@ layout: page
 title: "Factions"
 permalink: /expansions/factions
 ---
+<<<<<<< HEAD
 
 Throughout history different factions have vied for control within various societies and governments. Each has their own agenda. Now choose which faction you think will help you win on the battlefield in Risk 2210!
 
@@ -47,3 +48,5 @@ The bundled expansion pack contains high-resolution versions of all Faction card
 [![The fusion conservancy](/assets/faction_icons/the_fusion_conservancy.png)The Fusion Conservancy](/expansions/factions/the-fusion-conservancy)
 
 [![Tranquility](/assets/faction_icons/tranquility.png)Tranquility](/expansions/factions/tranquility)
+=======
+>>>>>>> refs/remotes/origin/master
