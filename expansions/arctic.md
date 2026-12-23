@@ -10,7 +10,7 @@ Print the map double-sided. At the start of the game, the Arctic map will be on 
 
 ---
 
-Map layout by [Oksel](http://boardgamegeek.com/user/Oksel), design by [MrMan2k3](http://boardgamegeek.com/user/MrMan2k3).
+Map layout by [Oksel](http://boardgamegeek.com/user/Oksel){:target="_blank"}, design by [MrMan2k3](http://boardgamegeek.com/user/MrMan2k3){:target="_blank"}.
 
 [Download Bundled Expansion Pack](/expansions/arctic_expansion.zip)
 

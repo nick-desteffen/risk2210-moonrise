@@ -5,7 +5,7 @@ permalink: /expansions/pluto
 ---
 
 
-Map layout by [marhawkman](http://boardgamegeek.com/user/marhawkman), design by [MrMan2k3](http://boardgamegeek.com/user/MrMan2k3).
+Map layout by [marhawkman](http://boardgamegeek.com/user/marhawkman){:target="_blank"}, design by [MrMan2k3](http://boardgamegeek.com/user/MrMan2k3){:target="_blank"}.
 
 ---
 

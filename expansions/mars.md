@@ -36,7 +36,7 @@ Standard game rules apply with the following exceptions:
 
 ---
 
-Map design by [v0lrath](http://boardgamegeek.com/user/v0lrath).
+Map design by [v0lrath](http://boardgamegeek.com/user/v0lrath){:target="_blank"}.
 
 [Download Bundled Expansion Pack](/expansions/mars_expansion.zip)
 

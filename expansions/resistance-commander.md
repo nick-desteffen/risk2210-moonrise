@@ -13,7 +13,7 @@ The Resistance Commander receives an eight sided dice on defensive rolls and an 
 
 ---
 
-Design and concept by [sklar](http://boardgamegeek.com/user/sklar).
+Design and concept by [sklar](http://boardgamegeek.com/user/sklar){:target="_blank"}.
 
 [Download Bundled Expansion Pack](/expansions/resistance_commander_expansion.zip)
 

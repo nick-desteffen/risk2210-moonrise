@@ -13,7 +13,7 @@ The Tech Commander receives an eight sided dice on defensive rolls and a six sid
 
 ---
 
-Design by [v0lrath](http://boardgamegeek.com/user/v0lrath).
+Design by [v0lrath](http://boardgamegeek.com/user/v0lrath){:target="_blank"}.
 
 [Download Bundled Expansion Pack](/expansions/tech_commander_expansion.zip)
 

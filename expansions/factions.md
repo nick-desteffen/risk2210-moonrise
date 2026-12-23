@@ -19,7 +19,7 @@ Choose a method for faction selection from the following:
 
 ---
 
-Card designs by [Grinborg](http://boardgamegeek.com/user/burbidge).
+Card designs by [Grinborg](http://boardgamegeek.com/user/burbidge){:target="_blank"}.
 
 [Download Bundled Expansion Pack](/expansions/factions_expansion.zip)
 

@@ -21,7 +21,7 @@ When/if the Global Warming card is played, the following occurs:
 
 ---
 
-Map layout and design by [Grinborg](http://boardgamegeek.com/user/burbidge).
+Map layout and design by [Grinborg](http://boardgamegeek.com/user/burbidge){:target="_blank"}.
 
 [Download Bundled Expansion Pack](/expansions/antarctica_expansion.zip)
 

@@ -9,7 +9,7 @@ permalink: /expansions/capitals
 
 ---
 
-Concept and design by [Mohawk](http://boardgamegeek.com/user/mohawk) and [Teleute](http://boardgamegeek.com/user/teleute)
+Concept and design by [Mohawk](http://boardgamegeek.com/user/mohawk){:target="_blank"} and [Teleute](http://boardgamegeek.com/user/teleute){:target="_blank"}
 
 [Download Bundled Expansion Pack](/expansions/capitals_expansion.zip)
 

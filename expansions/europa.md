@@ -5,7 +5,7 @@ permalink: /expansions/europa
 ---
 
 
-Map layout by [sklar](http://boardgamegeek.com/user/sklar), design by [v0lrath](http://boardgamegeek.com/user/v0lrath).
+Map layout by [sklar](http://boardgamegeek.com/user/sklar){:target="_blank"}, design by [v0lrath](http://boardgamegeek.com/user/v0lrath){:target="_blank"}.
 
 [Download Bundled Expansion Pack](/expansions/europa_expansion.zip)
 

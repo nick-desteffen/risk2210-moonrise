@@ -18,7 +18,7 @@ permalink: /expansions/titan
 5. Lunar commander is required for attack into and out of any lunar colony, but as shown in rule change 3, it is not necessary to have a lunar commander once underwater. Lunar command cards are playable on either lunar or water territories (water commander does not have to be in play).
 6. For every 6 unique neutral territories occupied, a player with a diplomat commander in play will receive an additional 3 troops at the beginning of each turn.
 
-Map layout by [gueltron](http://boardgamegeek.com/user/gueltron), design by [MrMan2k3](http://boardgamegeek.com/user/MrMan2k3).
+Map layout by [gueltron](http://boardgamegeek.com/user/gueltron){:target="_blank"}, design by [MrMan2k3](http://boardgamegeek.com/user/MrMan2k3){:target="_blank"}.
 
 [Download Bundled Expansion Pack](/expansions/titan_expansion.zip)
 
@@ -31,5 +31,5 @@ A pdf for printing your own cards
 [![Titan](/assets/titan/Titan.jpg)](/assets/titan/original/Titan.png)
 
 [![Rhea](/assets/titan/Rhea.jpg)](/assets/titan/original/Rhea.png)
-   
+
 [![Bonusboard](/assets/titan/BonusBoard.jpg)](/assets/titan/original/BonusBoard.png)

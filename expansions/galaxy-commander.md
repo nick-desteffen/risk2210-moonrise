@@ -11,7 +11,7 @@ permalink: /expansions/galaxy-commander
 
 The Galaxy Commander is used when playing with multiple maps. He receives an eight sided dice on defensive rolls and an eight sided dice when attacking between planets.
 
-Design and concept by [sklar](http://boardgamegeek.com/user/sklar).
+Design and concept by [sklar](http://boardgamegeek.com/user/sklar){:target="_blank"}.
 
 [Download Bundled Expansion Pack](/expansions/galaxy_commander_expansion.zip)
 
