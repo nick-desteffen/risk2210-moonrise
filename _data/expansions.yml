@@ -1,0 +1,23 @@
+- name: Maps
+  items:
+    - {title: "Antarctica", slug: antarctica}
+    - {title: "Arctic", slug: arctic}
+    - {title: "Asteroid Colonies", slug: asteroid-colonies}
+    - {title: "Dark Side of the Moon", slug: dark-side-of-the-moon}
+    - {title: "Europa", slug: europa}
+    - {title: "Io", slug: io}
+    - {title: "Mars", slug: mars}
+    - {title: "Pluto", slug: pluto}
+    - {title: "Titan", slug: titan}
+- name: Commanders
+  items:
+    - {title: "Galaxy Commander", slug: galaxy-commander}
+    - {title: "Majors Promo Cards", slug: majors-promo-cards}
+    - {title: "Resistance Commander", slug: resistance-commander}
+    - {title: "Tech Commander", slug: tech-commander}
+- name: Misc
+  items:
+    - {title: "Capitals", slug: capitals}
+    - {title: "Factions", slug: factions}
+    - {title: "Galactic Risk", slug: galactic-risk}
+    - {title: "Invasion of the Giant Amoebas", slug: invasion-of-the-giant-amoebas}
