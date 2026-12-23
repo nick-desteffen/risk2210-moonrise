@@ -63,7 +63,7 @@ The bundled expansion pack contains high-resolution versions of all Faction card
 - 0 Space Stations
 - 3 Random Cards, One for each commander
 
-During invasion, the player win all tie. But during defence, the player lose all ties.
+During invasion, the player wins all ties. But during defence, the player loses all ties.
 
 ![Church of Him](/assets/faction_cards/church_of_him.jpg)
 
@@ -80,7 +80,7 @@ During invasion, the player win all tie. But during defence, the player lose all
 - 0 Space Stations
 - 1 random card from any deck (must have the commander)
 
-Each turn, you receive one MOD for each commander you control (this MOD must be placed in the territory with the commander). You no longer receive fee MOD's from your Space Stations. Commanders cost 2 energy.
+Each turn, you receive one MOD for each commander you control (this MOD must be placed in the territory with the commander). You no longer receive free MOD's from your Space Stations. Commanders cost 2 energy.
 
 ![Free Militia](/assets/faction_cards/free_militia.jpg)
 
@@ -94,7 +94,7 @@ Each turn, you receive one MOD for each commander you control (this MOD must be 
 
 - 1 Energy
 - Naval Commander
-- Space Commender
+- Space Commander
 - 2 Space Stations
 
 At any time you may discard your Command Cards to receive 1 energy each.
@@ -221,7 +221,7 @@ When purchasing Command Cards, you may purchase up to 2 immediately playable car
 - 1 Space Station
 - 1 Random Tech Command Card
 
-Gain 20% (rounded up) Energy Bonus earch of your turns.
+Gain 20% (rounded up) Energy Bonus each of your turns.
 
 ![The Fusion Conservancy](/assets/faction_cards/the_fusion_conservancy.jpg)
 
