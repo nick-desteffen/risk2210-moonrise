@@ -17,12 +17,12 @@ permalink: /resources
 
 ### Links
 
-[Renegade Studios](https://renegadegamestudios.com/risk-2210-ad/){:target="_blank"}
-[Renegade Studios - Frontline Expansion](https://renegadegamestudios.com/risk-2210-a-d-frontline-expansion/){:target="_blank"}
-[Board Game Geek](https://boardgamegeek.com/boardgame/1829/risk-2210-d){:target="_blank"}
-[Reddit - /r/risk2210](https://reddit.com/r/risk2210){:target="_blank"}
-[Wikipedia Entry](https://en.wikipedia.org/wiki/Risk_2210_A.D.){:target="_blank"}
-[Command Card Creator](http://www.grinborg.com/Risk2210CardCreator.html){:target="_blank"} 
+[Renegade Studios](https://renegadegamestudios.com/risk-2210-ad/){:target="_blank"}  
+[Renegade Studios - Frontline Expansion](https://renegadegamestudios.com/risk-2210-a-d-frontline-expansion/){:target="_blank"}  
+[Board Game Geek](https://boardgamegeek.com/boardgame/1829/risk-2210-d){:target="_blank"}  
+[Reddit - /r/risk2210](https://reddit.com/r/risk2210){:target="_blank"}  
+[Wikipedia Entry](https://en.wikipedia.org/wiki/Risk_2210_A.D.){:target="_blank"}  
+[Command Card Creator](http://www.grinborg.com/Risk2210CardCreator.html){:target="_blank"}  
 [Belgium 2210](https://www.belgium2210.be/){:target="_blank"}
 
 ### Blogs / Articles
