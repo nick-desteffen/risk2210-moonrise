@@ -4,7 +4,6 @@ title: "Resources"
 permalink: /resources
 ---
 
-
 ### Files
 
 [Reference Card](/resources/Risk_2210_AD_Reference_Card.pdf)  
@@ -18,16 +17,14 @@ permalink: /resources
 
 ### Links
 
-[Avalon Hill](https://www.avalonhill.com)  
-[Board Game Geek](https://boardgamegeek.com/boardgame/1829/risk-2210-d)  
-[Wikipedia Entry](https://en.wikipedia.org/wiki/Risk_2210_A.D.)  
-[Command Card Creator](http://www.grinborg.com/Risk2210CardCreator.html)  
-[Belgium 2210](https://www.belgium2210.be/)  
-[Risk 2210 A.D. Turn-Based](https://www.sc2mapster.com/maps/risk-2210-d-turn-based/)
+[Renegade Studios](https://renegadegamestudios.com/risk-2210-ad/){:target="_blank"}
+[Renegade Studios - Frontline Expansion](https://renegadegamestudios.com/risk-2210-a-d-frontline-expansion/){:target="_blank"}
+[Board Game Geek](https://boardgamegeek.com/boardgame/1829/risk-2210-d){:target="_blank"}
+[Reddit (/r/risk2210)](https://reddit.com/r/risk2210){:target="_blank"}
+[Wikipedia Entry](https://en.wikipedia.org/wiki/Risk_2210_A.D.){:target="_blank"}  
+[Command Card Creator](http://www.grinborg.com/Risk2210CardCreator.html){:target="_blank"}  
+[Belgium 2210](https://www.belgium2210.be/){:target="_blank"}
 
-### Blogs
+### Blogs / Articles
 
-[Risk Players Blog](http://riskplayers.blogspot.com/)  
-[Kev's Lounge](http://kevslounge.blogspot.com/search/label/Risk%202210%20AD)  
-[Tyler2k's .info blog](https://sites.google.com/site/tyler2kdev/)  
-[SE Blog](https://sites.google.com/a/alumni.nd.edu/se-blog/risk)
+[Kev's Lounge](http://kevslounge.blogspot.com/search/label/Risk%202210%20AD){:target="_blank"}
