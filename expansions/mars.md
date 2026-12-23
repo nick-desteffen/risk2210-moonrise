@@ -3,7 +3,7 @@ layout: page
 title: "Mars"
 permalink: /expansions/mars
 ---
-<<<<<<< HEAD
+
 
 ### Explanantion
 
@@ -45,5 +45,3 @@ The bundled expansion pack contains high-resolution versions of the Mars map, Ph
 [![Mars](/assets/mars/Mars.jpg)](/assets/mars/original/Mars.jpg)
 
 [![Mars moons](/assets/mars/Mars-Moons.jpg)](/assets/mars/original/Mars-Moons.jpg)
-=======
->>>>>>> refs/remotes/origin/master

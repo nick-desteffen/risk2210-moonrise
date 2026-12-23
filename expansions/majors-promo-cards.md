@@ -3,7 +3,7 @@ layout: page
 title: "Majors Promo Cards"
 permalink: /expansions/majors-promo-cards
 ---
-<<<<<<< HEAD
+
 
 The Majors Promo Cards are a set of promotional cards that were given away at Gen Con (with the exception of the Tech card) to promote Risk 2210 A.D. The cards are powerful, but expensive to activate, command cards to supplement each commander's card deck. The art on the cards pay tribute to several people involved with the creation of Risk 2210 A.D.
 
@@ -26,5 +26,3 @@ The bundled expansion pack contains high-resolution versions of Majors Promo Car
 ![Nuclear](/assets/majors_promo_cards/nuclear.png)
 ![Space](/assets/majors_promo_cards/space.png)
 ![Tech](/assets/majors_promo_cards/tech.png)
-=======
->>>>>>> refs/remotes/origin/master

@@ -3,7 +3,7 @@ layout: page
 title: "Galaxy Commander"
 permalink: /expansions/galaxy-commander
 ---
-<<<<<<< HEAD
+
 
 ![Card back](/assets/galaxy_commander/card_back.png)
 
@@ -76,5 +76,3 @@ Here's a detailed breakdown of the Galaxy Commander deck:
   Cost: 0  
   Before First Invasion  
   Place the space station card on the table. Put 1 MOD in each territory in the space station.
-=======
->>>>>>> refs/remotes/origin/master

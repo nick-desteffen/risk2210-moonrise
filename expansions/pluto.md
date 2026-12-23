@@ -3,7 +3,7 @@ layout: page
 title: "Pluto"
 permalink: /expansions/pluto
 ---
-<<<<<<< HEAD
+
 
 Map layout by [marhawkman](http://boardgamegeek.com/user/marhawkman), design by [MrMan2k3](http://boardgamegeek.com/user/MrMan2k3).
 
@@ -20,5 +20,3 @@ A pdf for printing your own cards
 ---
 
 [![Pluto](/assets/pluto/Pluto.jpg)](/assets/pluto/original/Pluto.jpg)
-=======
->>>>>>> refs/remotes/origin/master

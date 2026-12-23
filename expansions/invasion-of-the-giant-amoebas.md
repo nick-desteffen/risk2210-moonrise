@@ -3,7 +3,7 @@ layout: page
 title: "Invasion of the Giant Amoebas"
 permalink: /expansions/invasion-of-the-giant-amoebas
 ---
-<<<<<<< HEAD
+
 
 ![Card back](/assets/amoebas/card_back.png)
 
@@ -50,5 +50,3 @@ Bundled expansion by [Grinborg](http://boardgamegeek.com/user/burbidge).
 [Download Bundled Expansion Pack](/expansions/invasion_of_giant_amoebas_expansion.zip)
 
 The bundled expansion pack contains tiff printouts of all the cards as well as the official rules.
-=======
->>>>>>> refs/remotes/origin/master

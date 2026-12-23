@@ -3,7 +3,6 @@ layout: page
 title: "Asteroid Colonies"
 permalink: /expansions/asteroid-colonies
 ---
-<<<<<<< HEAD
 
 This expansion works very well with the Io expansion; since it doesn't have any moons. It also works well as a suplemmental board for Earth or Mars.
 
@@ -27,5 +26,3 @@ Map layout by [sklar](http://boardgamegeek.com/user/sklar), design by [v0lrath](
 The bundled expansion pack contains a high-resolution version of the Asteroids map and each territory card.
 
 [![Asteroids](/assets/asteroids/Asteroids.jpg)](/assets/asteroids/original/Asteroids.jpg)
-=======
->>>>>>> refs/remotes/origin/master

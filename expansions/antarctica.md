@@ -3,7 +3,6 @@ layout: page
 title: "Antarctica"
 permalink: /expansions/antarctica
 ---
-<<<<<<< HEAD
 
 ## Rules
 
@@ -28,7 +27,6 @@ Map layout and design by [Grinborg](http://boardgamegeek.com/user/burbidge).
 
 The bundled expansion pack contains high-resolution versions of the Antarctica map and cards.
 
-[![Antarctica expansion pre warming](/assets/antarctica/antarctica_expansion_pre-warming.jpg)](/assets/antarctica/original/antarctica_expansion_pre-warming.jpg)   
+[![Antarctica expansion pre warming](/assets/antarctica/antarctica_expansion_pre-warming.jpg)](/assets/antarctica/original/antarctica_expansion_pre-warming.jpg)
+
 [![Antarctica expansion post warming](/assets/antarctica/antarctica_expansion_post-warming.jpg)](/assets/antarctica/original/antarctica_expansion_post-warming.jpg)
-=======
->>>>>>> refs/remotes/origin/master

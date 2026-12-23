@@ -3,7 +3,6 @@ layout: page
 title: "Arctic"
 permalink: /expansions/arctic
 ---
-<<<<<<< HEAD
 
 ## Rules
 
@@ -18,6 +17,5 @@ Map layout by [Oksel](http://boardgamegeek.com/user/Oksel), design by [MrMan2k3]
 The bundled expansion pack contains high-resolution versions of the Arctic map and a PDF sheet containing the cards.
 
 [![Arctic expansion pre warming](/assets/arctic/arctic_expansion_pre-warming.jpg)](/assets/arctic/original/arctic_expansion_pre-warming.jpg)
+
 [![Arctic expansion post warming](/assets/arctic/arctic_expansion_post-warming.jpg)](/assets/arctic/original/arctic_expansion_post-warming.jpg)
-=======
->>>>>>> refs/remotes/origin/master
