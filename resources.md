@@ -10,7 +10,7 @@ permalink: /resources
 [Command Card Summary](/resources/Command_Cards_Summary.pdf)  
 [Avalon Hill FAQ](/resources/Risk_2210_AD_FAQ.pdf)  
 [Official Rules](/resources/Risk_2210_AD_Manual.pdf)  
-[Frontline Expansion Rules (new)](/resources/Risk2210AD_Frontline_Rules_New.pdf) 
+[Frontline Expansion Rules (new)](/resources/Risk2210AD_Frontline_Rules_New.pdf)  
 [Frontline Expansion Rules (original)](/resources/Risk2210AD_Frontline_Rules.pdf)  
 [Devastation Markers](/resources/Devastation_Markers.jpg)  
 [Risk Font](/resources/gunship.zip)  
