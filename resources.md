@@ -9,11 +9,12 @@ permalink: /resources
 [Reference Card](/resources/Risk_2210_AD_Reference_Card.pdf)  
 [Command Card Summary](/resources/Command_Cards_Summary.pdf)  
 [Avalon Hill FAQ](/resources/Risk_2210_AD_FAQ.pdf)  
-[Instruction Manual](/resources/Risk_2210_AD_Manual.pdf)  
+[Official Rules](/resources/Risk_2210_AD_Manual.pdf)  
+[Frontline Expansion Rules (new)](/resources/Risk2210AD_Frontline_Rules_New.pdf) 
+[Frontline Expansion Rules (original)](/resources/Risk2210AD_Frontline_Rules.pdf)  
 [Devastation Markers](/resources/Devastation_Markers.jpg)  
 [Risk Font](/resources/gunship.zip)  
-[Combat Shell 3D Model (could be used as a commander model)](http://www.thingiverse.com/thing:21308)  
-[Frontline Rules PDF](/resources/Risk2210AD_Frontline_Rules.pdf)
+[Combat Shell 3D Model (could be used as a commander model)](http://www.thingiverse.com/thing:21308){:target="_blank"}  
 
 ### Links
 
