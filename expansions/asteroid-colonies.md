@@ -22,7 +22,7 @@ If a player plays the energy extraction card, they must posess all 4 asteroids i
 Map layout by [sklar](http://boardgamegeek.com/user/sklar){:target="_blank"}, design by [v0lrath](http://boardgamegeek.com/user/v0lrath){:target="_blank"}.
 
 [Download Bundled Expansion Pack](/expansions/asteroids_expansion.zip)  
-[Download Print Ready Pack](/expansions/asteroids_print_ready.zip)
+[Download Print Ready Pack](/expansions/asteroids_print_ready.zip)  
 
 The bundled expansion pack contains a high-resolution version of the Asteroids map and each territory card.
 

@@ -38,7 +38,7 @@ Standard game rules apply with the following exceptions:
 
 Map design by [v0lrath](http://boardgamegeek.com/user/v0lrath){:target="_blank"}.
 
-[Download Bundled Expansion Pack](/expansions/mars_expansion.zip)
+[Download Bundled Expansion Pack](/expansions/mars_expansion.zip)  
 [Download Print Ready Pack](/expansions/mars_print_ready.zip)  
 
 The bundled expansion pack contains high-resolution versions of the Mars map, Phobos & Diemos map, and each territory card.

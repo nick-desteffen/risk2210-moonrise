@@ -18,7 +18,7 @@ Aquire a 10 sided dice for use with the Mother, use a 6 sided die for Aqua Broth
 
 Map layout by [Teleute](http://boardgamegeek.com/user/teleute){:target="_blank"}, design by [v0lrath](http://boardgamegeek.com/user/v0lrath){:target="_blank"}.
 
-[Download Bundled Expansion Pack](/expansions/io_expansion.zip)
+[Download Bundled Expansion Pack](/expansions/io_expansion.zip)  
 [Download Print Ready Pack](/expansions/io_print_ready.zip)  
 
 The bundled expansion pack contains high-resolution versions of the Io map and each territory card.
